@@ -1,0 +1,44 @@
+#calculator{
+    background-color: #f5f5f5;
+    border: 1px solid #6C6C6C;
+    border-radius: 2px;
+    width: 200px;
+}
+#display{
+    margin: 5px 20px;
+    width: 150px;
+    font-size: 30px;
+    color: #333333;
+}
+.btn-con{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.btn{
+    background-color: #FFFFFF;
+    color: #000000;
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.20);
+}
+.ope-btn{
+    background-color: #FFFFFF;
+    color: #FF8028;
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.20);
+}
+.equ-btn{
+    background-color: #FF8028;
+    color: #FFFFFF;
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.20);
+}
